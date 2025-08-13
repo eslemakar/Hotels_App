@@ -28,3 +28,9 @@ export interface PlacesResponse {
   places: Place[];
   results: number;
 }
+export interface PlacesResponse {
+  message: string;
+  place: Place;
+ 
+}
+
